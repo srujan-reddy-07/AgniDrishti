@@ -1,0 +1,53 @@
+version: '3.8'
+
+services:
+  db:
+    image: postgis/postgis:15-3.3
+    container_name: agnidrishti_postgres
+    restart: always
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB:-agnidrishti}
+      POSTGRES_USER: ${POSTGRES_USER:-agnidrishti_user}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-agnidrishti_pass_dev}
+    ports:
+      - "${POSTGRES_PORT:-5432}:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-agnidrishti_user} -d ${POSTGRES_DB:-agnidrishti}"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    container_name: agnidrishti_backend
+    restart: always
+    ports:
+      - "8000:8000"
+    environment:
+      DATABASE_URL: postgresql://${POSTGRES_USER:-agnidrishti_user}:${POSTGRES_PASSWORD:-agnidrishti_pass_dev}@db:5432/${POSTGRES_DB:-agnidrishti}
+      ENVIRONMENT: development
+    depends_on:
+      db:
+        condition: service_healthy
+
+  frontend:
+    image: node:20-alpine
+    container_name: agnidrishti_frontend
+    working_dir: /app
+    ports:
+      - "5173:5173"
+    environment:
+      - VITE_API_URL=http://localhost:8000
+      - VITE_DEMO_MODE=false
+    volumes:
+      - .:/app
+    command: npx vite --host 0.0.0.0 --port 5173
+    depends_on:
+      - backend
+
+volumes:
+  postgres_data:

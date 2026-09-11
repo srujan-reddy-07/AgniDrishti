@@ -1,0 +1,15 @@
+{
+  "model_type": "IsolationForest",
+  "contamination": 0.1,
+  "features_used": [
+    "frp",
+    "brightness",
+    "duration_minutes",
+    "distance_to_industry_km",
+    "observation_count",
+    "average_frp",
+    "maximum_frp"
+  ],
+  "sample_count": 14,
+  "created_at": "2026-09-05T10:28:08.650976"
+}

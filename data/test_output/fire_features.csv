@@ -1,0 +1,13 @@
+observation_id,incident_id,latitude,longitude,observed_at,frp,brightness,bright_ti5,scan,track,confidence,day_night,satellite,instrument,hour_of_day,day_of_week,month,time_since_prev_observation_mins,duration_minutes,observation_count,distance_to_industry_km,near_industry_1km,near_industry_5km,near_industry_10km,industrial_site_type,nearby_industry_count_5km,distance_to_power_plant_km,near_power_plant_5km,nearby_observation_count_5km,weather_temperature,weather_humidity,weather_wind_speed
+10,6,22.3551,69.8519,2026-09-11T10:14:55.890013,21.0,318.9,,,,98,D,VIIRS SNPP,VIIRS,10,4,9,,0.0,1,320.36,0,0,0,Petrochemical & Refining,0,319.98,0,1,,,
+9,7,13.1668,80.2642,2026-09-11T12:14:55.890013,35.4,325.1,,,,86,N,MODIS Aqua,MODIS,12,4,9,120.0,0.0,1,593.99,0,0,0,Petroleum Refining,0,631.63,0,1,,,
+8,8,16.9891,82.2475,2026-09-11T13:14:55.890013,28.5,322.4,,,,72,D,VIIRS NOAA-20,VIIRS,13,4,9,60.0,0.0,1,129.0,0,0,0,Petroleum Refining,0,352.66,0,1,,,
+7,9,17.6868,83.2185,2026-09-11T14:14:55.890013,42.1,328.0,,,,79,D,MODIS Terra,MODIS,14,4,9,60.0,0.0,1,0.0,1,1,1,Petroleum Refining,1,410.55,0,1,,,
+5,5,22.3595,82.7501,2026-09-11T15:14:55.890013,76.2,338.2,,,,84,D,MODIS Aqua,MODIS,15,4,9,60.0,0.0,1,0.0,1,1,1,Thermal Energy & Smelting,1,0.27,1,1,,,
+6,10,18.7997,79.5147,2026-09-11T16:14:55.890013,63.8,332.6,,,,81,N,MODIS Terra,MODIS,16,4,9,60.0,0.0,1,0.0,1,1,1,Chemical & Fertilizers,1,0.32,1,1,,,
+2,2,20.8392,85.1511,2026-09-11T17:14:55.890013,112.0,346.8,,,,88,D,VIIRS NOAA-20,VIIRS,17,4,9,60.0,0.0,1,0.0,1,1,1,Steel & Metallurgy,1,300.59,0,1,,,
+1,1,21.1147,72.6514,2026-09-11T18:14:55.890013,148.5,354.2,,,,91,D,MODIS Terra,MODIS,18,4,9,60.0,0.0,1,0.0,1,1,1,Petrochemical & Refining,1,0.38,1,1,,,
+4,4,22.0667,88.0698,2026-09-11T18:14:55.890013,129.4,349.5,,,,89,D,VIIRS SNPP,VIIRS,18,4,9,0.0,0.0,1,0.0,1,1,1,Port & Petrochemicals,1,548.78,0,1,,,
+11,11,15.1394,76.9214,2026-09-11T18:14:55.890013,104.2,343.7,,,,85,D,VIIRS SNPP,VIIRS,18,4,9,0.0,0.0,1,491.62,0,0,0,Chemical & Fertilizers,0,491.58,0,1,,,
+3,3,19.9615,79.2961,2026-09-11T19:14:55.890013,165.8,361.0,,,,94,N,VIIRS SNPP,VIIRS,19,4,9,60.0,0.0,1,0.0,1,1,1,Chemical & Smelting,1,131.01,0,1,,,
+12,12,25.2138,75.8648,2026-09-11T19:14:55.890013,138.6,352.0,,,,92,N,MODIS Terra,MODIS,19,4,9,0.0,0.0,1,0.0,1,1,1,Synthetic Chemicals,1,561.86,0,1,,,
